@@ -10,5 +10,11 @@ namespace PromoCodeFactory.Core.Abstractions.Repositories
         Task<IEnumerable<T>> GetAllAsync();
 
         Task<T> GetByIdAsync(Guid id);
+
+        Task<bool> AddAsync(T entity);
+
+        Task<bool> RemoveByIdAsync(Guid id);
+    
+        Task<bool> UpdateAsync(T entity);
     }
 }

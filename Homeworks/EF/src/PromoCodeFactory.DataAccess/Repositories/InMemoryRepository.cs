@@ -27,5 +27,23 @@ namespace PromoCodeFactory.DataAccess.Repositories
         {
             return Task.FromResult(Data.FirstOrDefault(x => x.Id == id));
         }
+
+        public Task<T> AddAsync(T entity)
+        {
+            Data.ToList().Add(entity);
+            return Task.FromResult(entity);
+        }
+        
+        public Task DeleteAsync(Guid id)
+        {
+            var el = Data.ToList().FirstOrDefault(x => x.Id == id);
+            Data.ToList().Remove(el);
+            return Task.FromResult(true);
+        }
+
+        public Task UpdateAsync(T entity)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

@@ -1,0 +1,10 @@
+установка пакетов:
+dotnet add package  Microsoft.EntityFrameworkCore --version 8.0.22 
+dotnet add package  Microsoft.EntityFrameworkCore.Design --version 8.0.22 
+dotnet add package  Microsoft.EntityFrameworkCore.Relational --version 8.0.22 
+dotnet add package  Microsoft.EntityFrameworkCore.Tools --version 8.0.22 
+dotnet add package  Microsoft.EntityFrameworkCore.Sqllite --version 8.0.22
+
+установка миграций:
+dotnet ef migrations add InitialCreate --project PromoCodeFactory.DataAccess --startup-project PromoCodeFactory.WebHost
+dotnet ef database update --project PromoCodeFactory.DataAccess --startup-project PromoCodeFactory.WebHost

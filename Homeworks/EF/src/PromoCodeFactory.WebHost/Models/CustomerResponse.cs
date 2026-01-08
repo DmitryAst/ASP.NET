@@ -11,5 +11,7 @@ namespace PromoCodeFactory.WebHost.Models
         public string Email { get; set; }
         //TODO: Добавить список предпочтений
         public List<PromoCodeShortResponse> PromoCodes { get; set; }
+
+        public List<PrefernceResponse> Preferences { get; set; }
     }
 }

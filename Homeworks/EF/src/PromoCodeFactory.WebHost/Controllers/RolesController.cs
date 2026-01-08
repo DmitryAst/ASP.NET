@@ -15,9 +15,9 @@ namespace PromoCodeFactory.WebHost.Controllers
     [Route("api/v1/[controller]")]
     public class RolesController
     {
-        private readonly IRepository<Role> _rolesRepository;
+        private readonly IEfRepository<Role> _rolesRepository;
 
-        public RolesController(IRepository<Role> rolesRepository)
+        public RolesController(IEfRepository<Role> rolesRepository)
         {
             _rolesRepository = rolesRepository;
         }
